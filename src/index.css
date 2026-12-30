@@ -56,7 +56,7 @@ body {
 
 /* Curtain halves */
 .curtain-panel {
-  background-image: url('/images/curtain-silk.jpg');
+  background-image: url('/curtain-silk.jpg');
   background-size: 200% 100%;
   background-repeat: no-repeat;
   will-change: transform;

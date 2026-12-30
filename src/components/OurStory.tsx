@@ -31,7 +31,7 @@ export function OurStory() {
               className="relative z-10 overflow-hidden border border-[#D4AF37]/40 shadow-[0_24px_60px_rgba(20,20,20,0.14)]"
             >
               <img
-                src="/images/story-loom.jpg"
+                src="/story-loom.jpg"
                 alt="Artisan weaving gold zari into maroon silk on a traditional handloom"
                 loading="lazy"
                 className="aspect-[4/3] w-full object-cover transition-transform duration-700 hover:scale-105"
@@ -45,7 +45,7 @@ export function OurStory() {
               className="relative z-20 -mt-14 ml-auto w-[58%] border-4 border-[#FAF6F0] shadow-[0_18px_45px_rgba(20,20,20,0.16)] sm:-mt-20"
             >
               <img
-                src="/images/story-fabric.jpg"
+                src="/story-fabric.jpg"
                 alt="Stacks of vibrant Indian silk saree fabric with zari borders"
                 loading="lazy"
                 className="aspect-[4/3] w-full object-cover"

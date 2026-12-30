@@ -18,7 +18,7 @@ export function Hero({ onExplore, onTryLook }: HeroProps) {
     <section id="home" ref={ref} className="relative flex min-h-[calc(100vh-122px)] items-center overflow-hidden bg-[#141414]">
       <motion.div className="absolute inset-0 scale-110" style={{ y: imageY }}>
         <img
-          src="/images/hero-showroom.jpg"
+          src="/hero-showroom.jpg"
           alt="Luxury Indian saree showroom with stacked silk shelves and women in exquisite sarees"
           className="h-full w-full object-cover object-center"
         />
